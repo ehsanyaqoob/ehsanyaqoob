@@ -48,7 +48,7 @@ Version 1.1.0 on the App Store · Updated 11 November 2026
 
 | Since 2022 | Last 12 months | 2026 so far | Active days |
 | --- | --- | --- | --- |
-| 1121 | 589 | 579 | 145 |
+| 1121 | 589 | 579 | 144 |
 
 <sub>Contributions as of December 2026, private repositories included. Updated daily from GitHub.</sub>
 
