@@ -56,10 +56,10 @@ SwiftUI, SwiftData, CloudKit
 
 <!-- stats:start -->
 
-| Since 2022 | Last 12 months | 2026 so far | Active days |
+| Since 2022 | Last 12 months | 2027 so far | Active days |
 | --- | --- | --- | --- |
-| 1594 | 1052 | 1052 | 157 |
+| 1594 | 1052 | 0 | 157 |
 
-<sub>Contributions as of December 2026, private repositories included. Updated daily from GitHub.</sub>
+<sub>Contributions as of January 2027, private repositories included. Updated daily from GitHub.</sub>
 
 <!-- stats:end -->
